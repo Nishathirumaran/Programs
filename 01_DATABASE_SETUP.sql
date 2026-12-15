@@ -1,0 +1,19 @@
+SHOW DATABASES;
+
+CREATE DATABASE BANKLOAN_ANALYSIS;
+
+USE BANKLOAN_ANALYSIS;
+
+SELECT DATABASE();
+
+SELECT COUNT(*) FROM credit_risk_cleaned;
+
+SELECT COUNT(*) FROM loan_approval_cleaned;
+
+SELECT VERSION();
+
+SHOW VARIABLES LIKE 'local_infile';
+
+SET GLOBAL local_infile = 1;
+
+SHOW GLOBAL VARIABLES LIKE 'local_infile';
